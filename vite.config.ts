@@ -9,6 +9,8 @@ export default defineConfig({
         dts({
             insertTypesEntry: true,
             include: ['src'],
+            // TypeScript's node16 and nodenext modes want whole file names between type files.
+            beforeWriteFile: (_path, content) => ({ content: content.replace(/(from ['"]\.[^'"]+)/g, '$1.js') }),
         }),
     ],
     build: {
