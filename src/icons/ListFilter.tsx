@@ -12,9 +12,7 @@ export const ListFilter = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M1 2H1.75H14.25H15V3.5H14.25H1.75H1V2ZM5 12H5.75H10.25H11V13.5H10.25H5.75H5V12ZM3.75 7H3V8.5H3.75H12.25H13V7H12.25H3.75Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M15 2v1.5H1V2zm-4 10v1.5H5V12zm2-3.5V7H3v1.5z" clipRule="evenodd"></path>
         </svg>
     ),
 );

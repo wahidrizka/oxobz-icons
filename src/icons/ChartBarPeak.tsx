@@ -12,9 +12,7 @@ export const ChartBarPeak = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M14 1V1.75V14.25V15H12.5V14.25V1.75V1H14ZM8.75 6V6.75V14.25V15H7.25V14.25V6.75V6H8.75ZM3.5 10.75V10H2V10.75V14.25V15H3.5V14.25V10.75Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M12.5 1H14v14h-1.5zM7.25 6h1.5v9h-1.5zM3.5 10H2v5h1.5z" clipRule="evenodd"></path>
         </svg>
     ),
 );

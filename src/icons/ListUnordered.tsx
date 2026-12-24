@@ -12,9 +12,7 @@ export const ListUnordered = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M2.5 4a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5m0 5a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5m1.25 3.75a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0M6.75 2H6v1.5h9V2H6.75m0 5H6v1.5h9V7H6.75m0 5H6v1.5h9V12H6.75"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M2.5 4a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5m0 5a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5m1.25 3.75a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0M6 13.5h9V12H6zm9-5V7H6v1.5zm0-5V2H6v1.5z" clipRule="evenodd"></path>
         </svg>
     ),
 );

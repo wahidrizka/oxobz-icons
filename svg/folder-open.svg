@@ -1,3 +1,3 @@
 <svg data-testid="geist-icon" height="16" stroke-linejoin="round" viewBox="0 0 16 16" width="16" style="color: currentcolor;">
-<path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M13.5 4v2h-11V2.5H6l1.33 1q.68.49 1.5.5zM1 6V1h5.17a1 1 0 0 1 .6.2l1.46 1.1a1 1 0 0 0 .6.2H15V6h1l-.17 1.5-.58 5.28A2.5 2.5 0 0 1 12.76 15H3.24a2.5 2.5 0 0 1-2.49-2.22L.17 7.5 0 6zm13 1.5H1.68l.56 5.11a1 1 0 0 0 1 .89h9.52a1 1 0 0 0 1-.89l.56-5.11z"></path>
+<path fill="currentColor" fill-rule="evenodd" d="M1 1v5H0l.75 6.78A2.5 2.5 0 0 0 3.24 15h9.52l.24-.01a2.5 2.5 0 0 0 2.25-2.21L16 6h-1V2.5H8.83a1 1 0 0 1-.6-.2L6.77 1.2a1 1 0 0 0-.44-.19L6.17 1zm12.5 5V4H8.83a2.5 2.5 0 0 1-1.5-.5L6 2.5H2.5V6zM3.24 13.5a1 1 0 0 1-1-.89L1.68 7.5h12.64l-.56 5.11a1 1 0 0 1-1 .89z" clip-rule="evenodd"></path>
 </svg>

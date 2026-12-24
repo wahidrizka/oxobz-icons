@@ -12,9 +12,7 @@ export const Download = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M8.75 1V1.75V8.68934L10.7197 6.71967L11.25 6.18934L12.3107 7.25L11.7803 7.78033L8.70711 10.8536C8.31658 11.2441 7.68342 11.2441 7.29289 10.8536L4.21967 7.78033L3.68934 7.25L4.75 6.18934L5.28033 6.71967L7.25 8.68934V1.75V1H8.75ZM13.5 9.25V13.5H2.5V9.25V8.5H1V9.25V14C1 14.5523 1.44771 15 2 15H14C14.5523 15 15 14.5523 15 14V9.25V8.5H13.5V9.25Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M7.25 1h1.5v7.69l2.5-2.5 1.06 1.06-3.6 3.6a1 1 0 0 1-1.34.07l-.08-.07-3.6-3.6 1.06-1.06 2.5 2.5zM1 14a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.5h-1.5v5h-11v-5H1z" clipRule="evenodd"></path>
         </svg>
     ),
 );

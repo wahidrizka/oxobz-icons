@@ -12,9 +12,7 @@ export const FloppyDisk = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M13.5 4.72094V13.5C13.5 14.0523 13.0523 14.5 12.5 14.5H11.5V11C11.5 10.4477 11.0523 10 10.5 10H5.5C4.94772 10 4.5 10.4477 4.5 11V14.5H3.5C2.94772 14.5 2.5 14.0523 2.5 13.5V1.5H5V3.25V4H6.5V3.25V1.5H9.47383L13.5 4.72094ZM6 14.5H10V11.5H6V14.5ZM4.5 16H3.5C2.11929 16 1 14.8807 1 13.5V1.5V0H2.5H9.64922C9.87629 0 10.0966 0.0772807 10.2739 0.219131L14.6247 3.69976C14.8619 3.88953 15 4.17684 15 4.48062V13.5C15 14.8807 13.8807 16 12.5 16H11.5H10H6H4.5Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M4.5 16h-1l-.26-.01A2.5 2.5 0 0 1 1 13.5V0h8.65l.17.01a1 1 0 0 1 .45.2l4.35 3.49a1 1 0 0 1 .38.78v9.02a2.5 2.5 0 0 1-2.5 2.5h-8m0-1.5h-1a1 1 0 0 1-1-1v-12H5V4h1.5V1.5h2.97l4.03 3.22v8.78a1 1 0 0 1-1 1h-1V11a1 1 0 0 0-1-1h-5a1 1 0 0 0-1 1zm1.5 0h4v-3H6z" clipRule="evenodd"></path>
         </svg>
     ),
 );

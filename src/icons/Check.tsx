@@ -12,9 +12,7 @@ export const Check = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="m15.56 4-.53.53-8.8 8.8c-.68.68-1.78.68-2.47 0l.53-.54-.53.53-2.79-2.79L.44 10 1.5 8.94l.53.53 2.8 2.8c.1.09.25.09.35 0l8.79-8.8.53-.53z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" d="m15.56 4-9.32 9.32c-.69.69-1.8.69-2.48 0L.44 10 1.5 8.94l3.32 3.32c.1.1.26.1.36 0l9.32-9.32z"></path>
         </svg>
     ),
 );

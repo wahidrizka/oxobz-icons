@@ -12,9 +12,7 @@ export const Calendar = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M5.5 0.5V1.25V2H10.5V1.25V0.5H12V1.25V2H14H15.5V3.5V13.5C15.5 14.8807 14.3807 16 13 16H3C1.61929 16 0.5 14.8807 0.5 13.5V3.5V2H2H4V1.25V0.5H5.5ZM2 3.5H14V6H2V3.5ZM2 7.5V13.5C2 14.0523 2.44772 14.5 3 14.5H13C13.5523 14.5 14 14.0523 14 13.5V7.5H2Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M4 .5V2H.5v11.5A2.5 2.5 0 0 0 3 16h10a2.5 2.5 0 0 0 2.5-2.5V2H12V.5h-1.5V2h-5V.5zm9 14H3a1 1 0 0 1-1-1v-6h12v6a1 1 0 0 1-1 1M14 6H2V3.5h12z" clipRule="evenodd"></path>
         </svg>
     ),
 );

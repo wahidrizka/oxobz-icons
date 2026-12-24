@@ -13,8 +13,7 @@ export const InformationFillSmall = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fill="currentColor" fillOpacity=".08" d="M14 8A6 6 0 1 1 2 8a6 6 0 0 1 12 0"></path>
-<path fill="currentColor" fillRule="evenodd" clipRule="evenodd" d="M8 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2M7 7h-.75v1.5h1v2.75h1.5V8a1 1 0 0 0-1-1z"></path>
+            <path fill="currentColor" fillOpacity=".08" d="M14 8A6 6 0 1 1 2 8a6 6 0 0 1 12 0"></path><path fill="currentColor" fillRule="evenodd" d="M8 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2m.75 2a1 1 0 0 0-1-1h-1.5v1.5h1v2.75h1.5z" clipRule="evenodd"></path>
         </svg>
     ),
 );

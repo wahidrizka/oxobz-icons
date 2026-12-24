@@ -12,9 +12,7 @@ export const LockClosedSmall = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M9.5 6V7H6.5V6C6.5 5.17157 7.17157 4.5 8 4.5C8.82843 4.5 9.5 5.17157 9.5 6ZM5 7V6C5 4.34315 6.34315 3 8 3C9.65685 3 11 4.34315 11 6V7H12V11.5C12 12.3284 11.3284 13 10.5 13H5.5C4.67157 13 4 12.3284 4 11.5V7H5Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" d="M8 3a3 3 0 0 1 3 3v1h1v4.5c0 .83-.67 1.5-1.5 1.5h-5A1.5 1.5 0 0 1 4 11.5V7h1V6a3 3 0 0 1 3-3m0 1.5c-.83 0-1.5.67-1.5 1.5v1h3V6c0-.83-.67-1.5-1.5-1.5"></path>
         </svg>
     ),
 );

@@ -12,7 +12,7 @@ export const LogoVercel = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <g><path fillRule="evenodd" clipRule="evenodd" d="M8 1L16 15H0L8 1Z" fill="currentColor"></path></g>
+            <g><path fill="currentColor" fillRule="evenodd" d="m8 1 8 14H0z" clipRule="evenodd"></path></g>
         </svg>
     ),
 );

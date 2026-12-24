@@ -12,9 +12,7 @@ export const Plus = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M 8.75,1 H7.25 V7.25 H1.5 V8.75 H7.25 V15 H8.75 V8.75 H14.5 V7.25 H8.75 V1.75 Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M7.25 14.5h1.5V8.75h5.75v-1.5H8.75V1.5h-1.5v5.75H1.5v1.5h5.75z" clipRule="evenodd"></path>
         </svg>
     ),
 );

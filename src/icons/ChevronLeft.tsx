@@ -12,7 +12,7 @@ export const ChevronLeft = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fill="currentColor" fillRule="evenodd" clipRule="evenodd" d="m10.5 14.06-.53-.53-4.82-4.82a1 1 0 0 1 0-1.42l4.82-4.82.53-.53L11.56 3l-.53.53L6.56 8l4.47 4.47.53.53z"></path>
+            <path fill="currentColor" d="M5.15 8.7a1 1 0 0 1 0-1.4l5.35-5.36L11.56 3l-5 5 5 5-1.06 1.06z"></path>
         </svg>
     ),
 );

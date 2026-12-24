@@ -5,14 +5,14 @@ export const AcronymMarkdown = forwardRef<SVGSVGElement, IconProps>(
     ({ size = 16, color = 'currentColor', style, ...props }, ref) => (
         <svg
             ref={ref}
-            viewBox="0 0 22 14"
+            viewBox="0 0 22 16"
             height={size}
-            width={size * 1.5714285714285714}
+            width={size * 1.375}
             data-slot="oxobz-icon"
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd" d="M19.5 1.25H2.5C1.80964 1.25 1.25 1.80964 1.25 2.5V11.5C1.25 12.1904 1.80964 12.75 2.5 12.75H19.5C20.1904 12.75 20.75 12.1904 20.75 11.5V2.5C20.75 1.80964 20.1904 1.25 19.5 1.25ZM2.5 0C1.11929 0 0 1.11929 0 2.5V11.5C0 12.8807 1.11929 14 2.5 14H19.5C20.8807 14 22 12.8807 22 11.5V2.5C22 1.11929 20.8807 0 19.5 0H2.5ZM3 3.5H4H4.25H4.6899L4.98715 3.82428L7 6.02011L9.01285 3.82428L9.3101 3.5H9.75H10H11V4.5V10.5H9V6.79807L7.73715 8.17572L7 8.97989L6.26285 8.17572L5 6.79807V10.5H3V4.5V3.5ZM15 7V3.5H17V7H19.5L17 9.5L16 10.5L15 9.5L12.5 7H15Z" fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M1.25 12.5c0 .69.56 1.25 1.25 1.25h17c.69 0 1.25-.56 1.25-1.25v-9c0-.69-.56-1.25-1.25-1.25h-17c-.69 0-1.25.56-1.25 1.25zM19.5 15h-17A2.5 2.5 0 0 1 0 12.5v-9A2.5 2.5 0 0 1 2.5 1h17A2.5 2.5 0 0 1 22 3.5v9a2.5 2.5 0 0 1-2.5 2.5M4.69 4.5l.3.32L7 7.02l2.01-2.2.3-.32H11v7H9V7.8L7.74 9.18l-.74.8-.74-.8L5 7.8v3.7H3v-7zm10.31 6L12.5 8H15V4.5h2V8h2.5L17 10.5l-1 1z" clipRule="evenodd"></path>
         </svg>
     ),
 );

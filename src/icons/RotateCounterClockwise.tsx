@@ -12,9 +12,7 @@ export const RotateCounterClockwise = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fillRule="evenodd" clipRule="evenodd"
-                                                    d="M13.5 8C13.5 4.96643 11.0257 2.5 7.96452 2.5C5.42843 2.5 3.29365 4.19393 2.63724 6.5H5.25H6V8H5.25H0.75C0.335787 8 0 7.66421 0 7.25V2.75V2H1.5V2.75V5.23347C2.57851 2.74164 5.06835 1 7.96452 1C11.8461 1 15 4.13001 15 8C15 11.87 11.8461 15 7.96452 15C5.62368 15 3.54872 13.8617 2.27046 12.1122L1.828 11.5066L3.03915 10.6217L3.48161 11.2273C4.48831 12.6051 6.12055 13.5 7.96452 13.5C11.0257 13.5 13.5 11.0336 13.5 8Z"
-                                                    fill="currentColor"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M7.96 1A7 7 0 0 1 15 8a7.04 7.04 0 0 1-12.73 4.11l-.44-.6 1.2-.89.45.6A5.54 5.54 0 0 0 13.5 8 5.53 5.53 0 0 0 2.64 6.5H6V8H.75A.75.75 0 0 1 0 7.25V2h1.5v3.23A7 7 0 0 1 7.96 1" clipRule="evenodd"></path>
         </svg>
     ),
 );

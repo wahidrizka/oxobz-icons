@@ -12,7 +12,7 @@ export const FolderClosed = forwardRef<SVGSVGElement, IconProps>(
             style={{ color: color === 'currentColor' ? 'currentColor' : `var(--ds-${color})`, ...style }}
             {...props}
         >
-            <path fill="currentColor" fillRule="evenodd" clipRule="evenodd" d="M14.5 7.5v5a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-5zm0-1.5V4H8.83a2.5 2.5 0 0 1-1.5-.5L6 2.5H1.5V6zM0 1h6.17a1 1 0 0 1 .6.2l1.46 1.1a1 1 0 0 0 .6.2H16v10a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5V1"></path>
+            <path fill="currentColor" fillRule="evenodd" d="M2.5 15h11a2.5 2.5 0 0 0 2.5-2.5v-10H8.83a1 1 0 0 1-.6-.2L6.77 1.2a1 1 0 0 0-.44-.19L6.17 1H0v11.5A2.5 2.5 0 0 0 2.5 15m11-1.5h-11a1 1 0 0 1-1-1v-5h13v5a1 1 0 0 1-1 1m1-7.5h-13V2.5H6l1.33 1q.68.49 1.5.5h5.67z" clipRule="evenodd"></path>
         </svg>
     ),
 );
